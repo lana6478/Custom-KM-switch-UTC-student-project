@@ -1,0 +1,19 @@
+Ref,Qty,Part,Value / spec,Notes
+J1 J2,2,USB type-B socket,"Through-hole, right angle, PCB mount",Back edge - cables to PC 1 and PC 2. Check pin spacing on the datasheet before laying out.
+J3 J4,2,USB type-A socket,"Through-hole, right angle, PCB mount",Front edge - keyboard and mouse.
+SW1,1,Toggle switch,"4PDT ON-ON, miniature, 1/4 in (6.35 mm) bushing, solder lugs",Mounted in the lid and wired to the SW1 pads. 4PDT = 4 poles x 2 positions (12 lugs).
+U1,1,USB 2.0 hub module,"4-port, FE1.1s or CH334 based, with 2.54 mm pin holes for 5V / D- / D+ / GND",Only 1 upstream + 2 downstream ports are used. Must fit in 40 x 26 mm.
+F1,1,Resettable fuse (PTC),"0.5 A hold, radial through-hole, 16 V or more",Protects the PC's USB port if something shorts.
+C1,1,Electrolytic capacitor,"47 uF, 16 V or more, radial",Watch the polarity (stripe = negative).
+C2,1,Ceramic capacitor,"100 nF, 2.54 or 5.08 mm lead spacing",
+R1,1,Resistor,"1 kohm, 0.25 W",Sets the LED current (about 3 mA).
+LED1,1,LED,"3 mm, green",Lights when PC 1 is in control.
+LED2,1,LED,"3 mm, orange (or any colour)",Lights when PC 2 is in control.
+-,1,PCB,90 x 64 mm single or double sided,"Made in Circuit Wizard, see docs/build-guide.md"
+-,12,Hook-up wire,"Stranded, ~6 cm each, 7/0.2",SW1 lugs to SW1 pads. Twist each D+ and D- pair together.
+-,12,Hook-up wire,"Stranded, ~4 cm each",Hub module to H1 / H2 / H3 pads.
+-,4,Screw,"M3 x 6 self-tapping (or M3 x 6 with heat-set inserts)",PCB to the case standoffs.
+-,4,Screw,"M3 x 10 countersunk self-tapping (or with heat-set inserts)",Lid to the base.
+-,4,Rubber feet,"Stick-on, up to 10 mm diameter",Optional.
+-,1,Double-sided foam tape,,Holds the hub module in its bay.
+-,2,USB A-to-B cable,,"One to each PC (""printer cables"")."
