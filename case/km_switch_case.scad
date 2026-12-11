@@ -1,4 +1,4 @@
-// Custom KM switch - 3D printed case (base + lid)
+// Custom KM switch - 3D printed case  (base + lid)
 // ---------------------------------------------------------------------------
 // PCB and connector positions come from pcb_positions.scad, which is generated
 // by tools/layout.py, so the case always matches the PCB placement guide.
